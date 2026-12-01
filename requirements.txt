@@ -1,5 +1,5 @@
-torch
-segmentation-models-pytorch
+torch>=2.2
+segmentation-models-pytorch>=0.3.3
 tifffile
 scikit-image
 scipy
@@ -7,3 +7,7 @@ numpy
 pandas
 matplotlib
 openpyxl
+jupyterlab
+geopandas
+rasterio
+pyogrio

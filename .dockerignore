@@ -1,0 +1,4 @@
+data/images
+**/*.pt
+**/*.zip
+.git
