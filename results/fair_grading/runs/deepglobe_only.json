@@ -1,0 +1,34 @@
+{
+ "name": "deepglobe_only",
+ "threshold": 0.2,
+ "min_blob_px": 100,
+ "tta": true,
+ "precision": 0.5241736304739177,
+ "recall": 0.5710727628535822,
+ "f1": 0.5466190711424959,
+ "iou": 0.3761017232137354,
+ "relaxed_precision": 0.727809370624229,
+ "relaxed_recall": 0.7154643301903545,
+ "relaxed_f1": 0.7215840532606396,
+ "cl_completeness": 0.4185497470488803,
+ "cl_correctness": 0.49300951755822164,
+ "cl_f1": 0.4527385473488769,
+ "breaks_per_km": 3.822372118738351,
+ "label_pieces_per_km": 1.9111860593691754,
+ "per_town": {
+  "bonoua": {
+   "precision": 0.5241736304739177,
+   "recall": 0.5710727628535822,
+   "f1": 0.5466190711424959,
+   "iou": 0.3761017232137354,
+   "relaxed_precision": 0.727809370624229,
+   "relaxed_recall": 0.7154643301903545,
+   "relaxed_f1": 0.7215840532606396,
+   "cl_completeness": 0.4185497470488803,
+   "cl_correctness": 0.49300951755822164,
+   "cl_f1": 0.4527385473488769,
+   "breaks_per_km": 3.822372118738351,
+   "label_pieces_per_km": 1.9111860593691754
+  }
+ }
+}

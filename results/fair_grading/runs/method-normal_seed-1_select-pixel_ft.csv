@@ -1,0 +1,11 @@
+tile,town,real_m,osm_m,matched_m,misplaced_m,missing_m,phantom_m,model_found_matched_m,model_found_misplaced_m,model_found_missing_m
+yaou-bonoua_1696_2272.tif,bonoua,875.0,875.0,875.0,0.0,0.0,0.0,818.0,0.0,0.0
+yaou-bonoua_1696_2273.tif,bonoua,1001.5,866.0,869.5,34.5,97.5,0.0,821.5,27.5,65.0
+yaou-bonoua_1696_2274.tif,bonoua,848.0,783.0,686.5,65.0,96.5,29.5,349.0,10.0,0.0
+yaou-bonoua_1697_2272.tif,bonoua,1002.5,955.5,941.0,24.5,37.0,0.0,727.0,11.0,25.5
+yaou-bonoua_1697_2273.tif,bonoua,949.5,631.0,562.5,63.0,324.0,31.5,409.5,34.0,135.5
+yaou-bonoua_1697_2274.tif,bonoua,890.5,823.5,824.5,11.0,55.0,0.0,501.5,11.0,55.0
+yaou-bonoua_1699_2273.tif,bonoua,966.0,869.5,829.5,76.0,60.5,0.0,759.5,31.0,23.0
+yaou-bonoua_1700_2273.tif,bonoua,921.0,503.5,200.0,164.5,556.5,164.0,152.0,80.0,257.5
+yaou-bonoua_1700_2274.tif,bonoua,694.5,567.5,565.5,39.5,89.5,0.0,389.5,26.5,52.5
+yaou-bonoua_1701_2275.tif,bonoua,746.5,279.5,67.0,54.5,625.0,167.0,38.5,51.0,277.0

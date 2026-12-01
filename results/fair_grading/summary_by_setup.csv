@@ -1,0 +1,10 @@
+,precision,precision,recall,recall,f1,f1,relaxed_f1,relaxed_f1,cl_completeness,cl_completeness,cl_correctness,cl_correctness,cl_f1,cl_f1,breaks_per_km,breaks_per_km
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+setup,,,,,,,,,,,,,,,,
+normal | pixel | imagenet,0.474,0.016,0.65,0.038,0.548,0.012,0.712,0.018,0.397,0.038,0.499,0.014,0.442,0.029,5.546,1.137
+normal | centerline | imagenet,0.45,0.031,0.647,0.043,0.53,0.018,0.691,0.02,0.39,0.03,0.489,0.01,0.434,0.019,5.396,0.337
+band | centerline | imagenet,0.425,0.005,0.685,0.053,0.524,0.018,0.685,0.028,0.374,0.049,0.468,0.02,0.416,0.037,4.31,0.454
+cldice | centerline | imagenet,0.452,0.014,0.614,0.009,0.521,0.008,0.679,0.006,0.343,0.013,0.469,0.019,0.396,0.016,5.321,0.172
+band_cldice | centerline | imagenet,0.416,0.025,0.629,0.104,0.498,0.031,0.653,0.042,0.332,0.07,0.447,0.062,0.38,0.062,4.909,0.555
+normal | centerline | deepglobe,0.502,0.008,0.644,0.031,0.564,0.007,0.741,0.012,0.456,0.034,0.488,0.012,0.471,0.013,4.235,1.341
+band_cldice | centerline | deepglobe,0.472,0.01,0.733,0.031,0.574,0.004,0.75,0.002,0.484,0.018,0.482,0.014,0.483,0.011,3.523,0.749

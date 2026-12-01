@@ -1,0 +1,49 @@
+{
+ "name": "method-band_cldice_seed-1_select-centerline",
+ "config": {
+  "init": "imagenet",
+  "method": "band_cldice",
+  "select": "centerline",
+  "seed": 1,
+  "backbone": "resnet34",
+  "k": 16,
+  "epochs": 40,
+  "batch_size": 4,
+  "optimizer": "AdamW",
+  "band_px": 4,
+  "cl_weight": 0.5,
+  "cl_iters": 10
+ },
+ "threshold": 0.25,
+ "min_blob_px": 200,
+ "tta": true,
+ "minutes": 2.4,
+ "precision": 0.4155975305816853,
+ "recall": 0.7431328945027542,
+ "f1": 0.5330734205245742,
+ "iou": 0.3633947524097845,
+ "relaxed_precision": 0.6187375322730672,
+ "relaxed_recall": 0.8095356698096389,
+ "relaxed_f1": 0.7013925648733687,
+ "cl_completeness": 0.4106239460370764,
+ "cl_correctness": 0.4854441067206697,
+ "cl_f1": 0.444910347704407,
+ "breaks_per_km": 4.27206295623698,
+ "label_pieces_per_km": 1.9111860593691754,
+ "per_town": {
+  "bonoua": {
+   "precision": 0.4155975305816853,
+   "recall": 0.7431328945027542,
+   "f1": 0.5330734205245742,
+   "iou": 0.3633947524097845,
+   "relaxed_precision": 0.6187375322730672,
+   "relaxed_recall": 0.8095356698096389,
+   "relaxed_f1": 0.7013925648733687,
+   "cl_completeness": 0.4106239460370764,
+   "cl_correctness": 0.4854441067206697,
+   "cl_f1": 0.444910347704407,
+   "breaks_per_km": 4.27206295623698,
+   "label_pieces_per_km": 1.9111860593691754
+  }
+ }
+}
